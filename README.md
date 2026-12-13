@@ -8,7 +8,7 @@ Campus Events is an online platform that helps university students discover camp
 
 2. Problem Statement
 
-Students may find it difficult to know about university events and activities because information is shared across different channels. This platform aims to organize event information in one place.
+University students may find it difficult to stay informed about campus events because information is shared across different channels. As a result, they may miss event announcements or have trouble finding accurate details such as dates, times, and locations. The Campus Events Platform aims to organize event information in one place.
 
 3. Proposed Solution
 
