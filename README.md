@@ -36,26 +36,3 @@ The platform will provide the following services:
 
 To present a simple cloud-based service idea that makes discovering and organizing university events easier.
 
-
-
-Proposed Solution
-
-The Campus Events Platform is an online platform designed to help university students discover and participate in campus events.
-
-The platform provides the following features:
-
-* Event Listings: Students can view available university events.
-* Event Details: Students can see event descriptions, dates, times, and locations.
-* Online Registration: Students can register for events online.
-* Event Updates: Students can receive updates about events.
-
-Target Users
-
-The main target users are university students who want to discover and participate in campus activities.
-
-Expected Benefits
-
-* Easy access to information about university events.
-* Saving time and effort when registering for events.
-* Improving student participation in campus activities.
-* Better communication between students and event organizers.
